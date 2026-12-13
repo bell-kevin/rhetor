@@ -68,7 +68,7 @@ function Footer() {
       <div className="max-w-5xl mx-auto px-4 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-cream-dim">
         <span>rhetor — a speaking coach that never hears you</span>
         <a
-          href="https://github.com/rhetor-app/rhetor"
+          href="https://github.com/bell-kevin/rhetor"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-cream transition-colors"
