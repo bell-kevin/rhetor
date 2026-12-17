@@ -17,9 +17,6 @@ const LIKE_EXCLUSION_VERBS = new Set([
   'would', "i'd", 'was', 'is', 'be', 'something', 'things',
 ]);
 
-// Multi-word fillers that need joining
-const MULTI_WORD_FILLERS = ['you know', 'i mean', 'sort of', 'kind of', 'okay so'];
-
 /**
  * Detect filler words in a word-timestamp array.
  */

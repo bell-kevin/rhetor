@@ -182,11 +182,9 @@ export function detectHesitations(
     const frameLen = Math.floor(HESITATION_FRAME_S * SAMPLE_RATE);
     const hop = Math.floor(HESITATION_HOP_S * SAMPLE_RATE);
     let voicedFrames = 0;
-    let totalFrames = 0;
     const pitchValues: number[] = [];
 
     for (let i = startSample; i + frameLen <= endSample; i += hop) {
-      totalFrames++;
       const rms = segmentRMS(pcm, i, i + frameLen);
       if (rms > noiseFloor * 2) {
         voicedFrames++;
