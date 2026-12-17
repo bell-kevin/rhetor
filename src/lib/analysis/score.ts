@@ -32,10 +32,9 @@ function decayScore(rate: number, halfLife: number): number {
 }
 
 /**
- * Bell-shaped score: peaks at center of band, drops off outside.
+ * Band score: 100 inside the band, dropping off outside it.
  */
 function bandScore(value: number, min: number, max: number): number {
-  const center = (min + max) / 2;
   const halfWidth = (max - min) / 2;
   if (value >= min && value <= max) return 100;
   const dist = value < min ? min - value : value - max;
